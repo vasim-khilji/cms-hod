@@ -1,0 +1,104 @@
+CMS PRACTICAL
+
+P-1. Install WordPress
+1. Open browser and go to https://wordpress.org/download/
+2. Download the latest WordPress zip file.
+3. Install XAMPP from https://www.apachefriends.org/index.html
+4. Open XAMPP Control Panel and Start Apache and MySQL.
+5. Open browser and visit http://localhost/phpmyadmin
+6. Click New → Enter database name 'wpdb' → Click Create.
+7. Extract the downloaded WordPress zip file.
+8. Copy the WordPress folder into C:\xampp\htdocs\wordpress
+9. Open http://localhost/wordpress in browser.
+10. Select language → Continue.
+11. Enter database details: DB name: wpdb, Username: root, Password: blank, Host:
+localhost.
+12. Click Submit → Run Installation.
+13. Enter Site Title, Username, Password, Email → Install WordPress.
+14. Login at http://localhost/wordpress/wp-admin
+
+P-2. Create Page in WordPress & Display on Front
+1. Login at http://localhost/wordpress/wp-admin
+2. Click Pages → Add New.
+3. Enter Page Title and Content.
+4. Click Publish.
+5. Go to Appearance → Menus (http://localhost/wordpress/wp-admin/nav-
+menus.php).
+6. Click Create New Menu.
+7. Select the page → Click Add to Menu.
+8. Choose Display Location: Primary Menu.
+9. Click Save Menu.
+10. Visit http://localhost/wordpress to see page on front.
+
+P-3. Install Shopping Cart Plugin in WordPress
+1. Login to dashboard.
+2. Go to Plugins → Add New (http://localhost/wordpress/wp-admin/plugins.php).
+3. Search WooCommerce.
+4. Click Install Now → Activate.
+5. Follow WooCommerce setup wizard.
+6. Shop page available at http://localhost/wordpress/shop
+
+P-4. Create Blog Website in WordPress
+1. Login Dashboard.
+2. Go to Posts → Add New.
+3. Enter blog title and content.
+4. Click Publish.
+5. Go to Settings → Reading.
+6. Select 'Your homepage displays → Latest Posts'.
+7. Save Changes.
+8. Visit http://localhost/wordpress
+
+P-5. Create Page in Joomla
+1. Open http://localhost/joomla/administrator
+2. Login with admin credentials.
+3. Go to Content → Articles → Add New.
+4. Enter title and content → Save & Close.
+5. Go to Menus → Main Menu → Add New Menu Item.
+6. Select Menu Type: Single Article.
+7. Select created article → Save.
+8. Visit http://localhost/joomla
+
+P-6. Install Shopping Cart in Joomla
+1. Login Joomla admin.
+2. Go to Extensions → Manage → Install.
+3. Download VirtueMart from https://virtuemart.net
+4. Upload and install package.
+5. Go to Components → VirtueMart → Configure store.
+
+P-7. Create E-commerce Website in Joomla
+1. Install VirtueMart.
+2. Add Product Categories.
+3. Add Products with price and image.
+4. Create Shop Menu item.
+5. Frontend users can add to cart and checkout.
+
+P-8. Install Laravel
+1. Install Composer from https://getcomposer.org
+2. Open Command Prompt.
+3. Run: composer create-project laravel/laravel libraryapp
+4. Go inside folder: cd libraryapp
+5. Run: php artisan serve
+6. Open http://127.0.0.1:8000
+9. Create Model & Controller in Laravel
+1. Open project folder in CMD.
+2. Run: php artisan make:model Book -m
+3. Run: php artisan make:controller BookController
+10. Create Library Database
+1. Open http://localhost/phpmyadmin
+2. Create database 'library'.
+3. Open project .env file and set DB_DATABASE=library.
+4. Edit migration file fields.
+5. Run php artisan migrate.
+11. Perform CRUD Operations
+1. Define routes in routes/web.php.
+2. Add CRUD methods in BookController.
+3. Create blade views.
+4. Run server and test operations.
+12. Install Magento
+1. Install XAMPP and Composer.
+2. Download Magento from https://magento.com/tech-resources/download
+3. Extract to C:\xampp\htdocs\magento
+4. Create database 'magento'.
+5. Run composer install.
+6. Run Magento setup command.
+7. Admin panel: http://localhost/magento/admin
