@@ -79,22 +79,26 @@ P-8. Install Laravel
 4. Go inside folder: cd libraryapp
 5. Run: php artisan serve
 6. Open http://127.0.0.1:8000
-9. Create Model & Controller in Laravel
+
+P-9. Create Model & Controller in Laravel
 1. Open project folder in CMD.
 2. Run: php artisan make:model Book -m
 3. Run: php artisan make:controller BookController
-10. Create Library Database
+
+P-10. Create Library Database
 1. Open http://localhost/phpmyadmin
 2. Create database 'library'.
 3. Open project .env file and set DB_DATABASE=library.
 4. Edit migration file fields.
 5. Run php artisan migrate.
-11. Perform CRUD Operations
+
+P-11. Perform CRUD Operations
 1. Define routes in routes/web.php.
 2. Add CRUD methods in BookController.
 3. Create blade views.
 4. Run server and test operations.
-12. Install Magento
+
+P-12. Install Magento
 1. Install XAMPP and Composer.
 2. Download Magento from https://magento.com/tech-resources/download
 3. Extract to C:\xampp\htdocs\magento
